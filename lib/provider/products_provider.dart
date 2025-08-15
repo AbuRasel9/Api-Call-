@@ -1,5 +1,5 @@
 import 'package:api_call/api_call_services/api_call_services.dart';
-import 'package:api_call/model/comments_model.dart';
+import 'package:api_call/model/get_all_products.dart';
 import 'package:flutter/cupertino.dart';
 
 class CommentsProvider extends ChangeNotifier{

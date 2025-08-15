@@ -1,4 +1,4 @@
-import 'package:api_call/provider/get_comments_provider.dart';
+import 'package:api_call/provider/products_provider.dart';
 import 'package:api_call/view/get_api_call_view/get_api_call_view.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';

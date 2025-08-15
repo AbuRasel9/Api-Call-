@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
-import '../../provider/get_comments_provider.dart';
+import '../../provider/products_provider.dart';
 class GetApiCallView extends StatefulWidget {
   const GetApiCallView({super.key});
 
