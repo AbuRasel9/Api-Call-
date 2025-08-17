@@ -1,6 +1,5 @@
 import 'package:api_call/provider/products_provider.dart';
-import 'package:api_call/view/get_api_call_view/get_api_call_view.dart';
-import 'package:flutter/cupertino.dart';
+import 'package:api_call/view/home_screen/home_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
@@ -16,11 +15,11 @@ class MyApp extends StatelessWidget {
     return MultiProvider(
       providers: [
         
-        ChangeNotifierProvider(create: (context) => CommentsProvider(),)
+        ChangeNotifierProvider(create: (context) => ProductProvider(),)
       ],
       child: const MaterialApp(
         debugShowCheckedModeBanner: false,
-        home: GetApiCallView(),
+        home: HomeScreen(),
       ),
     );
   }

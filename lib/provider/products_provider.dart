@@ -1,19 +1,21 @@
-import 'package:api_call/api_call_services/api_call_services.dart';
 import 'package:api_call/model/get_all_products.dart';
+import 'package:api_call/repository/product_repo.dart';
+import 'package:api_call/repository/product_repo_impl.dart';
 import 'package:flutter/cupertino.dart';
 
-class CommentsProvider extends ChangeNotifier{
+class ProductProvider extends ChangeNotifier{
+  final _productRepo=ProductRepoImpl();
 
   //variable
-  List<CommentsModel> _allCommentsList=[];
+  GetAllProductsModel? _getAllProduct;
 
   //get variable
-  List<CommentsModel>get allCommentsList=>_allCommentsList;
+  GetAllProductsModel? get getAllProduct=>_getAllProduct;
 
 
   //function
-  Future<void>getAllCommentList()async{
-    _allCommentsList=await ApiCallServices().getAllComments();
+  Future<void>fetchProductListApi()async{
+    _getAllProduct=await _productRepo.fetchProducts();
     notifyListeners();
   }
 
