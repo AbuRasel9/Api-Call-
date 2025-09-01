@@ -11,7 +11,7 @@ class AppThemeData {
   static final lightThemeData = ThemeData(
     useMaterial3: true,
     scaffoldBackgroundColor: CupertinoColors.systemGrey6,
-    cardTheme: CardTheme(
+    cardTheme: CardThemeData(
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.circular(9),
       ),
@@ -123,7 +123,7 @@ class AppThemeData {
   static final darkThemeData = ThemeData(
     useMaterial3: true,
     scaffoldBackgroundColor: Colors.black45,
-    cardTheme: CardTheme(
+    cardTheme: CardThemeData(
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.circular(9),
       ),
